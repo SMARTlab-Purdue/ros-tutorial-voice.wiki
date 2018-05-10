@@ -1,7 +1,8 @@
 
 # Installation of relevant dependencies/packages
 
-## ROS (indigo or kinetic): For the detailed instruction, follow this link [ROS Installation](http://wiki.ros.org/indigo/Installation/Ubuntu)
+* ROS (indigo or kinetic): For the detailed instruction, follow this link [ROS Installation] (http://wiki.ros.org/indigo/Installation/Ubuntu)
+
 * Python 2.7: Use the command below to check your Python version
 ```
 python -V

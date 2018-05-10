@@ -1,5 +1,4 @@
 
-# Installation of relevant dependencies/packages
 ## Installing required dependencies
 * ROS (indigo or kinetic): For the detailed instruction, follow this link [ROS Installation] (http://wiki.ros.org/indigo/Installation/Ubuntu)
 

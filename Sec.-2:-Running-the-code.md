@@ -51,12 +51,6 @@ $ roslaunch turtlebot_gazebo turtlebot_world.launch
 
 Following screenshots demonstrate gazebo moving according to voice commands given.
 
-<!---
-1) Forward and Stop --->
-![forward then stop](https://github.rcac.purdue.edu/ByungcheolMinGroup/ROS-tutorials/blob/master/images/Voice/voice4.png)
-<!---
-3) Backward
-![backward](https://github.rcac.purdue.edu/ByungcheolMinGroup/ROS-tutorials/blob/master/images/Voice/voice5.png)
-4) Left
-![left](https://github.rcac.purdue.edu/ByungcheolMinGroup/ROS-tutorials/blob/master/images/Voice/voice6.png)
---->
+
+![forward then stop](![](https://github.com/SMARTlab-Purdue/ros-tutorial-voice/blob/master/images/voice4.png))
+

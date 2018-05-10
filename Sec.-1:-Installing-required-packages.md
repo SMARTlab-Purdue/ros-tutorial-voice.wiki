@@ -34,9 +34,9 @@ simple ROS wrapper for using Pocketsphinx (via gstreamer) with ROS. Under your ~
 $ git clone https://github.com/mikeferguson/pocketsphinx.git
 ```
 
-Then, clone the voice control repo of this tutorial. Voice control is wrapper class that uses IBM TTY module and pocketsphinx.
+Then, clone the voice control repo of this tutorial (this tutorial). Voice control is wrapper class that uses IBM TTY module and pocketsphinx.
 ```
-$ git clone https://github.rcac.purdue.edu/ByungcheolMinGroup/RosVoiceControl_V1.git
+$ git clone https://github.com/SMARTlab-Purdue/ros-tutorial-voice.git
 ```
 
 Once, Cloned all the required repositories let's make sure all the packages are compiled without any error. Navigate to catkin workspace (~/catkin_ws) and run the following command:

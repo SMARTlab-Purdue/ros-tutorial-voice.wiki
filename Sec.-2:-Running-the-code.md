@@ -52,5 +52,5 @@ $ roslaunch turtlebot_gazebo turtlebot_world.launch
 Following screenshots demonstrate gazebo moving according to voice commands given.
 
 
-![forward then stop](![](https://github.com/SMARTlab-Purdue/ros-tutorial-voice/blob/master/images/voice4.png))
+![](https://github.com/SMARTlab-Purdue/ros-tutorial-voice/blob/master/images/voice4.png)
 

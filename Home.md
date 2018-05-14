@@ -9,13 +9,13 @@ E.g. Once the user ask the robot to "forward". The robot executes it and then se
 ## Demonstration video:
 Please watch the videos below to get an idea of what you can expect to achieve from this tutorial.
 
-https://youtu.be/DZRAPy7TteU>
+https://youtu.be/DZRAPy7TteU
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/DZRAPy7TteU/0.jpg)](https://youtu.be/DZRAPy7TteU)
 
 
 # Credits
-This tutorial is prepared by Manoj Penmetcha (mpenmetc@purdue.edu) and Yeonju Ho.
+This tutorial is prepared by Manoj Penmetcha (mpenmetc@purdue.edu) and Yeonju Oh.
 
 The git repository is maintained by Ramviyas Parasuraman (ramviyas@purdue.edu).
 
